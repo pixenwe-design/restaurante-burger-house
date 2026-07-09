@@ -1058,3 +1058,15 @@ body {
 }
 
 }
+.logo {
+    text-decoration: none;
+    color: inherit;
+    outline: none;
+}
+
+.logo:focus,
+.logo:focus-visible,
+.logo:active {
+    outline: none;
+    box-shadow: none;
+}
