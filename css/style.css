@@ -1071,20 +1071,16 @@ body {
     box-shadow: none;
 }
 .footer-credit{
+    width: 100%;
     margin-top: 20px;
-    padding: 18px 0;
+    padding-top: 20px;
     border-top: 1px solid rgba(255,255,255,.08);
     text-align: center;
-    color: #888;
+    color: #8d8d8d;
     font-size: 14px;
 }
 
-.footer-credit a{
+.footer-credit strong{
     color: #ffc400;
-    text-decoration: none;
     font-weight: 700;
-}
-
-.footer-credit a:hover{
-    color: #fff;
 }
