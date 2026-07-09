@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+
+  <g stroke="#FFC400"
+     stroke-width="3"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Pan superior -->
+    <path d="M14 24C14 15 22 9 32 9C42 9 50 15 50 24"/>
+
+    <!-- Semillas -->
+    <circle cx="22" cy="17" r="1"/>
+    <circle cx="28" cy="14" r="1"/>
+    <circle cx="36" cy="14" r="1"/>
+    <circle cx="42" cy="17" r="1"/>
+
+    <!-- Base pan superior -->
+    <path d="M12 28H52"/>
+
+    <!-- Lechuga -->
+    <path d="M16 34C18 32 20 36 22 34C24 32 26 36 28 34C30 32 32 36 34 34C36 32 38 36 40 34C42 32 44 36 48 34"/>
+
+    <!-- Carne -->
+    <path d="M16 40H48"/>
+
+    <!-- Queso -->
+    <path d="M18 46H46"/>
+
+    <!-- Pan inferior superior -->
+    <path d="M14 52H50"/>
+
+    <!-- Pan inferior curvo -->
+    <path d="M16 52C16 59 22 63 32 63C42 63 48 59 48 52"/>
+
+  </g>
+
+</svg>

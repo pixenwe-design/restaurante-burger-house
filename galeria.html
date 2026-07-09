@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Burger House PY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    <div class="logo-icon">
+      <img src="img/icons/burger-logo.svg" alt="Burger House">
+    </div>
+    <div>
+      <span>BURGER</span>
+      <strong>HOUSE</strong>
+    </div>
+    <b>PY</b>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="galeria.html" class="active">Galería</a>
+    <a href="index.html#ubicacion">Ubicación</a>
+  </nav>
+
+  <a href="https://wa.me/595985993848" target="_blank" class="btn-red">
+    <img class="wsp-logo" src="img/icons/whatsapp.png" alt="WhatsApp">
+    Pedir por WhatsApp
+  </a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<section class="gallery-banner">
+ 
+</section>
+
+<section class="gallery-page">
+  
+  <div class="gallery-grid">
+
+    <img src="img/menu/combo-clasico.png" alt="Combo Clásico">
+    <img src="img/menu/combo-cheddar.png" alt="Combo Cheddar">
+    <img src="img/menu/papas-house.png" alt="Papas House">
+    <img src="img/menu/combo-house.png" alt="Combo House">
+
+    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900" alt="Hamburguesa Gourmet">
+    <img src="img/menu/combo-familiar.png" alt="Combo Familiar">
+    <img src="img/menu/papas-cheddar.png" alt="Papas Cheddar">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Burger Clásica">
+
+    <img src="img/menu/sprite.jpg" alt="Sprite">
+    <img src="img/menu/fanta-naranja.png" alt="Fanta Naranja">
+    <img src="img/menu/agua-mineral.png" alt="Agua Mineral">
+    <img src="img/menu/papas-bacon.png" alt="Papas Bacon">
+
+    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=900" alt="Hamburguesa Doble">
+    <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=900" alt="Chicken Burger">
+    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=900" alt="Papas Especiales">
+    <img src="https://images.unsplash.com/photo-1610440042657-612c34d95e9f?w=900" alt="Combo Burger">
+
+    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900" alt="Interior Restaurante">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Local Restaurante">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Mesa Restaurante">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=900" alt="Clientes Restaurante">
+
+    <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900" alt="Cocina Restaurante">
+    <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=900" alt="Parrilla">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900" alt="Plato Gourmet">
+    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=900" alt="Hamburguesa con Papas">
+
+  </div>
+</section>
+
+<a href="https://wa.me/595985993848" target="_blank" class="floating-wsp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<button class="cart-toggle" id="cartToggle">
+  🛒 <span id="cartCount">0</span>
+</button>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h2>Mi pedido</h2>
+    <button id="cartClose">×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Tu carrito está vacío.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">Gs. 0</strong>
+    </div>
+
+    <a href="#" id="sendOrder" class="cart-send">
+      Enviar por WhatsApp
+    </a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

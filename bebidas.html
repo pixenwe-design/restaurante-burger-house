@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bebidas | Burger House PY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    <div class="logo-icon">
+      <img src="img/icons/burger-logo.svg" alt="Burger House">
+    </div>
+    <div>
+      <span>BURGER</span>
+      <strong>HOUSE</strong>
+    </div>
+    <b>PY</b>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="galeria.html">Galería</a>
+    <a href="index.html#ubicacion">Ubicación</a>
+  </nav>
+
+  <a href="https://wa.me/595985993848" target="_blank" class="btn-red">
+    <img class="wsp-logo" src="img/icons/whatsapp.png" alt="WhatsApp">
+    Pedir por WhatsApp
+  </a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<section class="menu-banner">
+  <img src="img/menu-banner.png" alt="Menú Digital">
+</section>
+
+<section class="menu-page">
+
+<div class="menu-tabs">
+
+    <a href="menu.html">
+        <img src="img/icons/cat-burger.svg" alt="">
+        Hamburguesas
+    </a>
+
+    <a href="papas.html">
+        <img src="img/icons/cat-fries.svg" alt="">
+        Papas
+    </a>
+
+    <a href="bebidas.html" class="active">
+        <img src="img/icons/cat-drink.svg" alt="">
+        Bebidas
+    </a>
+
+    <a href="combos.html">
+        <img src="img/icons/cat-combo.svg" alt="">
+        Combos
+    </a>
+
+</div>
+
+<h2 class="menu-category-title">
+  <img src="img/icons/cat-drink.svg" alt="">
+  Bebidas
+</h2>
+
+<div class="menu-products">
+
+  <div class="menu-product">
+    <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=700" alt="">
+    <h3>Coca-Cola 500ml</h3>
+    <p>Gaseosa Coca-Cola bien fría.</p>
+    <strong>Gs. 8.000</strong>
+    <a href="https://wa.me/595985993848" target="_blank">Pedir</a>
+  </div>
+
+  <div class="menu-product">
+    <img src="img/menu/sprite.jpg" alt="Sprite 500ml">
+    <h3>Sprite 500ml</h3>
+    <p>Refrescante bebida sabor lima-limón.</p>
+    <strong>Gs. 8.000</strong>
+    <a href="https://wa.me/595985993848" target="_blank">Pedir</a>
+  </div>
+
+  <div class="menu-product">
+    <img src="img/menu/fanta-naranja.png" alt="Fanta Naranja">
+    <h3>Fanta Naranja</h3>
+    <p>Gaseosa sabor naranja.</p>
+    <strong>Gs. 8.000</strong>
+    <a href="https://wa.me/595985993848" target="_blank">Pedir</a>
+  </div>
+
+  <div class="menu-product">
+    <img src="img/menu/agua-mineral.png" alt="Agua Mineral">
+    <h3>Agua Mineral</h3>
+    <p>Agua mineral sin gas.</p>
+    <strong>Gs. 5.000</strong>
+    <a href="https://wa.me/595985993848" target="_blank">Pedir</a>
+  </div>
+
+</div>
+
+<div class="order-banner">
+
+  <img class="order-food" src="img/order-banner-food.png" alt="Combo Burger">
+
+  <div class="order-content">
+    <h2>¿Listo para <span>hacer tu pedido?</span></h2>
+    <p>Escribinos por WhatsApp y recibí tu pedido rápido.</p>
+  </div>
+
+  <a href="https://wa.me/595985993848" target="_blank">
+    Pedir por WhatsApp
+  </a>
+
+</div>
+
+</section>
+
+<a href="https://wa.me/595985993848" target="_blank" class="floating-wsp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- CARRITO -->
+<button class="cart-toggle" id="cartToggle">
+  🛒 <span id="cartCount">0</span>
+</button>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h2>Mi pedido</h2>
+    <button id="cartClose">×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Tu carrito está vacío.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">Gs. 0</strong>
+    </div>
+
+    <a href="#" id="sendOrder" class="cart-send">
+      Enviar por WhatsApp
+    </a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
