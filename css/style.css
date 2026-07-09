@@ -543,6 +543,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 60px;
+  flex-wrap: wrap;
 }
 
 .footer-item {
@@ -1070,14 +1071,15 @@ body {
     outline: none;
     box-shadow: none;
 }
-.footer-credit{
-    width: 100%;
-    margin-top: 20px;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255,255,255,.08);
-    text-align: center;
-    color: #8d8d8d;
-    font-size: 14px;
+.footer-credit {
+  flex: 0 0 100%;
+  width: 100%;
+  margin-top: 10px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  text-align: center;
+  color: #8d8d8d;
+  font-size: 14px;
 }
 
 .footer-credit strong{
